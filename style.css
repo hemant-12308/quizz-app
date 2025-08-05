@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f8f8f8;
+}
+
+.hidden {
+  display: none;
+}
+
+.quiz-title {
+  background: yellow;
+  display: inline-block;
+  padding: 10px;
+  font-size: 24px;
+}
+
+#start-btn, #next-btn, #retry-btn {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.timer {
+  font-size: 24px;
+  font-weight: bold;
+  background-color: green;
+  display: inline-block;
+  padding: 5px 10px;
+  color: white;
+  border-radius: 5px;
+}
+
+#answer-buttons button {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  border: none;
+  background: white;
+  border: 2px solid black;
+}
+
+#answer-buttons button.correct {
+  background: lightgreen;
+  border-color: green;
+}
+
+#answer-buttons button.wrong {
+  background: lightcoral;
+  border-color: red;
+}
+
+.progress-bar {
+  width: 80%;
+  height: 20px;
+  background: #ddd;
+  margin: auto;
+  position: relative;
+}
+
+#progress {
+  height: 100%;
+  background: green;
+  width: 0%;
+}
